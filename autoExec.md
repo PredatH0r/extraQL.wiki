@@ -1,10 +1,16 @@
-autoExec - GameStart AutoExec/Fullscreen
-===
+r_autoFullscreen
+---
+With this console variable you can define whether extraQL should switch Quake Live into fullscreen or windowed mode when you join or leave a match.
 
-This script allows you to execute certain actions when you switch between in-game and browser mode.
-It adds a "Auto Exec..." menu item to the "Userscripts" menu, where you can configure the actions.
+Values are:  
+1: go fullscreen when joining a match  
+2: go window mode when leaving a match  
+3: both  
 
-![Menu Item](http://beham.biz/extraql/autoexec1.png)
+gamestart.cfg
+---
+You can create this file in your config folder (next to your qzconfig.cfg and autoexec.cfg) and it will be executed whenever you switch into game mode.
 
-
-![Menu Item](http://beham.biz/extraql/autoexec2.png)
+gameend.cfg
+---
+You can create this file in your config folder (next to your qzconfig.cfg and autoexec.cfg) and it will be executed whenever you switch back to web-ui mode.
