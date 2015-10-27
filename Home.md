@@ -17,5 +17,5 @@ The EXE file can call the steam_api.dll to change your steam nickname. It can se
 
 Included scripts
 ---
-- **[[autoExec]]**: allows you executed actions when entering/exitting game-mode (like toggling full-screen)
-- **steamNick**: adds a /steamnick <nickname> command to change your steam nickname. (works with unicode characters) 
+- **[[autoExec]]**: executes actions when you enter/leave game-mode (like toggling full-screen)
+- **steamNick**: adds a /steamnick <nickname> command to change your steam nickname
