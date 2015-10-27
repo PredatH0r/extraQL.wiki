@@ -1,4 +1,4 @@
-![screenshot](http://i.imgur.com/LBaSJUY.png)
+![screenshot](http://i.imgur.com/fLDu2sK.png)
 
 What is extraQL?
 ---
