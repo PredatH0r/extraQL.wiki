@@ -12,8 +12,7 @@ c:\\program files (x86)\\Steam\\SteamApps\\workshop\\content\\282440\\539252269
 Do I need the .exe?
 ---
 Yes. 
-The EXE file can call the steam_api.dll to change your steam nickname. It can send a Alt+Enter key combination to the QuakeLive window. It can ...
-... do stuff on behalf of userscripts which are not possible in pure javascript.
+The EXE file can call the steam_api.dll to change your steam nickname. It can send an Alt+Enter key combination to the Quake Live window. It can ... do stuff that is impossible with plain javascript.
 
 Included scripts
 ---
