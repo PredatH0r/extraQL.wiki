@@ -6,6 +6,8 @@ extraQL is a bundle of javascript files which enhance QuakeLive functionality an
 
 The best way to get extraQL and keep it automatically updated is through the [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=539252269)
 
+How do I start it?
+---
 When you subscribe to the workshop item, you find the downloaded files under:  
 c:\\program files (x86)\\Steam\\SteamApps\\workshop\\content\\282440\\539252269
 
