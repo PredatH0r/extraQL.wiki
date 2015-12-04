@@ -14,9 +14,11 @@ c:\\program files (x86)\\Steam\\SteamApps\\workshop\\content\\282440\\539252269
 Do I need the .exe?
 ---
 Yes. 
-The EXE file can call the steam_api.dll to change your steam nickname. It can send an Alt+Enter key combination to the Quake Live window. It can ... do stuff that is impossible with plain javascript.
+The EXE file can call the steam_api.dll to change your steam nickname. It can send an Alt+Enter key combination to the Quake Live window. It can read the console dump and extract information needed by some scripts, It can ... do stuff that is impossible with plain javascript.
 
 Included scripts
 ---
-- **[[autoExec]]**: executes actions when you enter/leave game-mode (like toggling full-screen)
-- **[[steamNick]]**: adds sn_clan, sn_name, sn_suffix and steamnick cvars to change your steam nickname
+- **[[AutoExec]]**: executes actions when you enter/leave game-mode (like toggling full-screen)
+- **[[SteamNick]]**: adds sn_clan, sn_name, sn_suffix and steamnick cvars to change your steam nickname
+- **Whois**: adds a /whois command to show known alias nicknames of players
+- **InstaBounce**: automatically detects servers with the InstaBounce game type and sets up your config
